@@ -2,6 +2,8 @@
 
 Demonstração de uma interface em português e inglês. O `LangProvider` mantém o idioma no React Context, o `useLang` dá acesso às traduções e o seletor atualiza o idioma da página.
 
+![Interface em inglês, com os botões EN e PT e o painel de detalhes aberto](preview.png)
+
 Com Node.js 20.9+ e pnpm:
 
 ```sh
